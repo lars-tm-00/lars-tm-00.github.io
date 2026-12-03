@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Auftragspilot Demo</title>
+<!-- Short link larsomatic.org/demo -> WhatsApp demo. Default source "linkedin"; override with ?quelle=x, ?lang=en passes through. -->
+<script>
+  var p = new URLSearchParams(location.search);
+  if (!p.get("quelle")) p.set("quelle", "linkedin");
+  location.replace("https://app.larsomatic.org/a/demo/larsomatic-demo?" + p.toString());
+</script>
+<meta http-equiv="refresh" content="0; url=https://app.larsomatic.org/a/demo/larsomatic-demo?quelle=linkedin">
+<link rel="canonical" href="https://app.larsomatic.org/a/demo/larsomatic-demo">
+</head>
+<body><p><a href="https://app.larsomatic.org/a/demo/larsomatic-demo?quelle=linkedin">Weiter zur Auftragspilot-Demo</a></p></body>
+</html>
